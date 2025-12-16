@@ -1,0 +1,4 @@
+.git\
+.vscode\
+sync_to_server.bat
+exclude.txt 

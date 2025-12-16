@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 250 250">
+  <!-- Background -->
+  <circle cx="125" cy="125" r="125" fill="#ffffff"/>
+  
+  <!-- Chef Outfit -->
+  <path d="M50 170c0 0 0-30 10-50s25-30 65-30 65 10 75 30 10 50 10 50v30c0 0-35 20-80 20s-80-20-80-20v-30z" fill="#f5f5f5" stroke="#333333" stroke-width="2"/>
+  <path d="M105 130c0 0 15 20 40 0" fill="none" stroke="#333333" stroke-width="2"/>
+  <circle cx="85" cy="140" r="5" fill="#222222"/>
+  <circle cx="165" cy="140" r="5" fill="#222222"/>
+  
+  <!-- Chef Hat -->
+  <path d="M60 90c0-20 30-45 65-45s65 25 65 45c0 15-10 25-20 30H80c-10-5-20-15-20-30z" fill="#f5f5f5" stroke="#333333" stroke-width="2"/>
+  <path d="M80 120c0 0 20-15 45-15s45 15 45 15" fill="none" stroke="#333333" stroke-width="2"/>
+  
+  <!-- Face -->
+  <ellipse cx="125" cy="140" rx="40" ry="45" fill="#f8c19a"/>
+  
+  <!-- Masculine features -->
+  <path d="M105 175c10 5 30 5 40 0" fill="none" stroke="#333333" stroke-width="2"/>
+  
+  <!-- Mustache -->
+  <path d="M90 155c15 5 25 5 40 0" fill="#333333"/>
+  <path d="M130 155c10 5 20 5 30 0" fill="#333333"/>
+  
+  <!-- Short hair -->
+  <path d="M85 115c0 0-5-10-5-20 5-5 15-10 25-15m65 35c0 0 5-10 5-20-5-5-15-10-25-15" fill="none" stroke="#222" stroke-width="3"/>
+  
+  <!-- Bushy eyebrows -->
+  <path d="M95 128c10-5 20 0 20 0" fill="none" stroke="#333333" stroke-width="3"/>
+  <path d="M135 128c10-5 20 0 20 0" fill="none" stroke="#333333" stroke-width="3"/>
+  
+  <!-- Chef's collar -->
+  <path d="M75 170l15-15m85 15l-15-15" fill="none" stroke="#333333" stroke-width="2"/>
+  
+  <!-- Buttons -->
+  <circle cx="125" cy="180" r="5" fill="#222222"/>
+  <circle cx="125" cy="200" r="5" fill="#222222"/>
+</svg> 
